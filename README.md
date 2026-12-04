@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 1. Las frases **Combinator selectors**, **Pseudo-class selectors**, **Pseudo-elements selectors** y **Attribute selectors**, encontradas en el documento `html`, han de estar vinculadas (utilizar la etiqueta `a`) a los siguientes enlaces:
 
     * https://www.w3schools.com/css/css_combinators.asp
