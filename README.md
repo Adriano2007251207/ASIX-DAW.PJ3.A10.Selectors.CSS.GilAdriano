@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 1. Las frases **Combinator selectors**, **Pseudo-class selectors**, **Pseudo-elements selectors** y **Attribute selectors**, encontradas en el documento `html`, han de estar vinculadas (utilizar la etiqueta `a`) a los siguientes enlaces:
 
     * https://www.w3schools.com/css/css_combinators.asp
@@ -37,3 +38,6 @@
 
 5. Utilizar GitHub Pages para desplegar la web en internet
 6. Entregar la URL de GitHub Pages y la URL del repositorio en la actividad en Moodle
+=======
+# ASIX-DAW.PJ3.A10.Selectors.CSS.GilAdriano
+>>>>>>> 820dc3dc3d12ce67d73914e3716ee7205e3ff68e
